@@ -2,7 +2,7 @@
 
 CryptFs Vault (shown as CryptFs on your device) opens and creates encrypted vaults in the gocryptfs format on iPhone, iPad and Mac. Here is how to get help, report a problem, or ask for a feature.
 
-Last updated: October 31, 2026
+Last updated: December 6, 2026
 
 ## Getting help
 
@@ -14,7 +14,7 @@ Open an issue on GitHub:
 
 1. If a vault does not open, check that the vault folder contains `gocryptfs.conf` and that you are using the vault's password.
 2. If a vault in iCloud Drive or Dropbox shows missing or old files, open the same folder in the Files app, Finder or the Dropbox app to check that the storage service has finished syncing it.
-3. If a vault does not appear in the Files app or Finder, check that "Show in Files" (on iPhone and iPad) or "Show in Finder" (on Mac) is on for it in Settings, and that the vault is unlocked.
+3. If a vault does not appear in the Files app or Finder, check that "Show in Files" (on iPhone and iPad) or "Show in Finder" (on Mac) is on for it in Settings. A locked vault shows there too, and opens the unlock screen.
 4. Make sure you have the latest CryptFs from the App Store.
 
 ## Reporting a bug
